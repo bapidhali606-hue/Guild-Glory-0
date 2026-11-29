@@ -1,0 +1,56 @@
+{
+  "8511842727": {
+    "unique_device_id": "Google|71a68f60-4c6d-466b-b7e4-8d1edfed68e3",
+    "client_ip": "103.145.210.140",
+    "brand": "Redmi",
+    "model": "Redmi Note 12 Pro",
+    "gpu_renderer": "Adreno (TM) 618",
+    "gpu_version": "OpenGL ES 3.2",
+    "system_software": "Android OS 13 / API-33 (TP1A.220624.014)"
+  },
+  "7ddca97a7d9b1b6e0288ee5be3590914": {
+    "unique_device_id": "Google|71a68f60-4c6d-466b-b7e4-8d1edfed68e3",
+    "client_ip": "103.145.210.140",
+    "brand": "Redmi",
+    "model": "Redmi Note 12 Pro",
+    "gpu_renderer": "Adreno (TM) 618",
+    "gpu_version": "OpenGL ES 3.2",
+    "system_software": "Android OS 13 / API-33 (TP1A.220624.014)"
+  },
+  "8511916979": {
+    "unique_device_id": "Google|ece17f84-8f13-400b-8a2b-40813ea9ce7e",
+    "client_ip": "49.36.128.45",
+    "brand": "Redmi",
+    "model": "Redmi Note 12 Pro",
+    "gpu_renderer": "Adreno (TM) 618",
+    "gpu_version": "OpenGL ES 3.2",
+    "system_software": "Android OS 13 / API-33 (TP1A.220624.014)"
+  },
+  "d483a67807d0ac64ed0efad5d5735871": {
+    "unique_device_id": "Google|ece17f84-8f13-400b-8a2b-40813ea9ce7e",
+    "client_ip": "49.36.128.45",
+    "brand": "Redmi",
+    "model": "Redmi Note 12 Pro",
+    "gpu_renderer": "Adreno (TM) 618",
+    "gpu_version": "OpenGL ES 3.2",
+    "system_software": "Android OS 13 / API-33 (TP1A.220624.014)"
+  },
+  "8511919553": {
+    "unique_device_id": "Google|a658d1ab-8999-4afb-ba7c-b45fb461aae5",
+    "client_ip": "49.36.128.45",
+    "brand": "Asus",
+    "model": "Asus ASUS_AI2501_B",
+    "gpu_renderer": "Adreno (TM) 640",
+    "gpu_version": "OpenGL ES 3.2",
+    "system_software": "Android OS 12 / API-31 (SP1A.210812.016.C2)"
+  },
+  "f5f9df50074e21e35ed38ed19b740fdb": {
+    "unique_device_id": "Google|a658d1ab-8999-4afb-ba7c-b45fb461aae5",
+    "client_ip": "49.36.128.45",
+    "brand": "Asus",
+    "model": "Asus ASUS_AI2501_B",
+    "gpu_renderer": "Adreno (TM) 640",
+    "gpu_version": "OpenGL ES 3.2",
+    "system_software": "Android OS 12 / API-31 (SP1A.210812.016.C2)"
+  }
+}

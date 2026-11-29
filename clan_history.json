@@ -1,0 +1,84 @@
+{
+  "3050874301": {
+    "initial_total_glory": 21361,
+    "initial_weekly_glory": 8128,
+    "started_at": 1795936064.02312,
+    "history": [
+      {
+        "t": 1795936064,
+        "time": "12:37",
+        "total_glory": 21361,
+        "weekly_glory": 8128,
+        "weekly_gained": 0,
+        "total_gained": 0
+      },
+      {
+        "t": 1795936118,
+        "time": "12:38",
+        "total_glory": 21361,
+        "weekly_glory": 8128,
+        "weekly_gained": 0,
+        "total_gained": 0
+      },
+      {
+        "t": 1795937445,
+        "time": "13:00",
+        "total_glory": 21371,
+        "weekly_glory": 8138,
+        "weekly_gained": 10,
+        "total_gained": 10
+      },
+      {
+        "t": 1795937533,
+        "time": "13:02",
+        "total_glory": 21371,
+        "weekly_glory": 8138,
+        "weekly_gained": 10,
+        "total_gained": 10
+      }
+    ],
+    "last_info": {
+      "clan_id": "3050874301",
+      "clan_name": "\u1dbb\u02e3\u1b44\u3164God\u3164Army",
+      "captain_uid": 8761762924,
+      "level": 3,
+      "capacity": 30,
+      "member_count": 30,
+      "slogan": "[b][c][ffd319] Welcome!",
+      "region": "IND",
+      "honor_points": 202648,
+      "total_glory": 21371,
+      "weekly_glory": 8138,
+      "next_reward_at": 1795991400
+    }
+  },
+  "8069502603": {
+    "initial_total_glory": null,
+    "initial_weekly_glory": 0,
+    "started_at": 1795937488.0286517,
+    "history": [
+      {
+        "t": 1795937488,
+        "time": "13:01",
+        "total_glory": 0,
+        "weekly_glory": 0,
+        "weekly_gained": 0,
+        "total_gained": 0
+      }
+    ],
+    "last_info": {
+      "clan_id": "8069502603",
+      "clan_name": "Guild 8069502603",
+      "captain_uid": 0,
+      "level": 1,
+      "capacity": 55,
+      "member_count": 0,
+      "slogan": "",
+      "region": "IND",
+      "honor_points": 0,
+      "total_glory": 0,
+      "weekly_glory": 0,
+      "next_reward_at": 0
+    }
+  }
+}

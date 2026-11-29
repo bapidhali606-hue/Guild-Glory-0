@@ -1,0 +1,46 @@
+{
+  "admin": {
+    "password": "fdb420b73cbe242bfcf946b4a5e095d711c891ed78e12a724b9878166a4068c8",
+    "is_admin": true,
+    "credits": 999999,
+    "guilds": [],
+    "created": 1795933953.8946657
+  },
+  "zx om ff": {
+    "password": "825f8083aa01d065e05cbcea259cb9ea6ec1e725c2526a5e437f88d2887b2ae0",
+    "is_admin": false,
+    "credits": 9999997,
+    "guilds": [
+      {
+        "guild_id": "8069502603",
+        "clan_id": "8069502603",
+        "count": 1,
+        "region": "IND",
+        "at": 1795937484.005682
+      },
+      {
+        "guild_id": "3050874301",
+        "clan_id": "3050874301",
+        "count": 1,
+        "region": "IND",
+        "at": 1795937531.3010776
+      }
+    ],
+    "created": 1795933953.9996011
+  },
+  "zx om": {
+    "password": "825f8083aa01d065e05cbcea259cb9ea6ec1e725c2526a5e437f88d2887b2ae0",
+    "is_admin": false,
+    "credits": 9999998,
+    "guilds": [
+      {
+        "guild_id": "3050874301",
+        "clan_id": "3050874301",
+        "count": 1,
+        "region": "BD",
+        "at": 1795936058.926214
+      }
+    ],
+    "created": 1795936037.5198562
+  }
+}
